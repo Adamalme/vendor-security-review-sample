@@ -3,8 +3,11 @@
 > **This is a sample.** The company, the vendors and every finding below are made up to show the format of the report. It is not a real client and not a real review.
 
 **Prepared for:** Harbor Lane Accounting (fictional, 12 staff)
+
 **Prepared by:** Adam Alme, Gaashaan Cyber
+
 **Date:** December 2026
+
 
 ## 1. Summary
 
